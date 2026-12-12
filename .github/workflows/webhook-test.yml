@@ -2,7 +2,7 @@ name: DeployPilot dependency check
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, 'fixture/assisted-mismatch-*', 'fixture/autonomous-mismatch-*']
     paths: [requirements.txt]
   push:
     branches: [main]
