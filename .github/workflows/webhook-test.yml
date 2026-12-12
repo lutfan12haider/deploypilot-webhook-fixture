@@ -1,6 +1,9 @@
 name: DeployPilot dependency check
 
 on:
+  pull_request:
+    branches: [main]
+    paths: [requirements.txt]
   push:
     branches: [main]
     paths: [requirements.txt]
