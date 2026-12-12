@@ -1,0 +1,19 @@
+name: DeployPilot Failure Test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test-failure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+
+    steps:
+      - name: Simulate dependency failure
+        run: |
+          echo "ModuleNotFoundError: No module named 'requests'"
+          exit 1
